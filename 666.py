@@ -1,0 +1,5 @@
+
+a,b,c,d=2,3,4,5
+print(a,b,c,d,sep='+')
+f=a+b+c+d
+print(f)
